@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEZA Doors — Meta + Google Ads Creative Intelligence Audit · 2025 vs 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0d10; --bg-2: #0f1318; --panel: #131820; --panel-2: #181e27; --panel-3: #1d2530;
+  --border: #232b37; --border-2: #2c3543;
+  --text: #e8ecef; --text-2: #a4adb8; --text-3: #6b7480;
+  --teal: #2dd4bf; --teal-bg: rgba(45, 212, 191, 0.1);
+  --green: #4ade80; --green-bg: rgba(74, 222, 128, 0.12);
+  --red: #f87171; --red-bg: rgba(248, 113, 113, 0.12);
+  --amber: #fbbf24; --amber-bg: rgba(251, 191, 36, 0.12);
+  --purple: #a78bfa; --purple-bg: rgba(167, 139, 250, 0.12);
+  --blue: #60a5fa; --blue-bg: rgba(96, 165, 250, 0.12);
+  --orange: #fb923c;
+  --google: #4285f4; --google-bg: rgba(66, 133, 244, 0.12);
+  --meta: #1877f2; --meta-bg: rgba(24, 119, 242, 0.12);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body {
+  background: var(--bg); color: var(--text);
+  font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+.mono { font-family: 'JetBrains Mono', monospace; }
+.app { display: grid; grid-template-columns: 260px 1fr; min-height: 100vh; }
+
+.sidebar {
+  background: var(--bg-2); border-right: 1px solid var(--border);
+  padding: 20px 0; display: flex; flex-direction: column;
+  position: sticky; top: 0; height: 100vh; overflow-y: auto;
+}
+.sidebar-brand {
+  display: flex; align-items: center; gap: 12px;
+  padding: 0 20px 20px; border-bottom: 1px solid var(--border); margin-bottom: 12px;
+}
+.brand-logo {
+  width: 36px; height: 36px; background: var(--teal-bg); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--teal); font-size: 18px;
+}
+.brand-text { line-height: 1.2; }
+.brand-name { font-size: 14px; font-weight: 600; color: var(--text); }
+.brand-sub { font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.nav-section-label {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.08em; padding: 14px 20px 6px;
+  display: flex; align-items: center; gap: 8px;
+}
+.nav-section-label.meta { color: var(--teal); }
+.nav-section-label.google { color: var(--google); }
+.nav-section-label.summary { color: var(--purple); }
+.nav-section-label::before {
+  content: ''; display: inline-block; width: 4px; height: 4px; border-radius: 50%;
+}
+.nav-section-label.meta::before { background: var(--teal); }
+.nav-section-label.google::before { background: var(--google); }
+.nav-section-label.summary::before { background: var(--purple); }
+.nav { display: flex; flex-direction: column; gap: 2px; padding: 0 8px; }
+.nav-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 8px 12px; border-radius: 6px;
+  font-size: 12.5px; font-weight: 500; color: var(--text-2);
+  cursor: pointer; border: none; background: transparent; width: 100%; text-align: left;
+  transition: all 0.15s;
+}
+.nav-item:hover { background: var(--panel); color: var(--text); }
+.nav-item.active.meta-active { background: var(--teal-bg); color: var(--teal); }
+.nav-item.active.google-active { background: var(--google-bg); color: var(--google); }
+.nav-item.active.summary-active { background: var(--purple-bg); color: var(--purple); }
+.nav-item.active { position: relative; }
+.nav-item.active::before {
+  content: ''; position: absolute; left: -8px; top: 50%;
+  transform: translateY(-50%); width: 3px; height: 16px; border-radius: 0 2px 2px 0;
+}
+.nav-item.active.meta-active::before { background: var(--teal); }
+.nav-item.active.google-active::before { background: var(--google); }
+.nav-item.active.summary-active::before { background: var(--purple); }
+.nav-icon { width: 15px; height: 15px; flex-shrink: 0; opacity: 0.9; }
+
+.sidebar-footer {
+  margin-top: auto; padding: 14px 20px; border-top: 1px solid var(--border);
+  font-size: 11px; color: var(--text-3); line-height: 1.6;
+}
+.sidebar-footer strong { color: var(--text-2); font-weight: 500; }
+.acct-id { color: var(--teal); font-family: 'JetBrains Mono', monospace; font-size: 10px; margin-top: 4px; display: block; }
+
+.main { padding: 0; overflow-x: hidden; }
+
+.topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 32px; border-bottom: 1px solid var(--border);
+  background: var(--bg-2); position: sticky; top: 0; z-index: 50;
+}
+.topbar-left { display: flex; align-items: center; gap: 14px; }
+.year-vs {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 600;
+}
+.year-pill { padding: 5px 11px; border-radius: 20px; letter-spacing: 0.03em; }
+.year-pill.y25 { background: var(--amber-bg); color: var(--amber); }
+.year-pill.y26 { background: var(--teal-bg); color: var(--teal); }
+.year-pill::before {
+  content: ''; display: inline-block; width: 6px; height: 6px;
+  border-radius: 50%; margin-right: 6px; vertical-align: middle;
+}
+.year-pill.y25::before { background: var(--amber); }
+.year-pill.y26::before { background: var(--teal); }
+.year-vs-arrow { color: var(--text-3); font-size: 14px; }
+.topbar-right { font-size: 12px; color: var(--text-3); }
+
+.note-banner {
+  margin: 24px 32px 0; padding: 14px 18px;
+  background: rgba(251, 191, 36, 0.06); border: 1px solid rgba(251, 191, 36, 0.25);
+  border-radius: 8px; display: flex; align-items: flex-start; gap: 10px;
+  font-size: 12.5px; line-height: 1.6; color: var(--text-2);
+}
+.note-banner strong { color: var(--amber); font-weight: 600; }
+
+.headline-banner {
+  margin: 24px 32px 0; padding: 18px 22px;
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.08) 0%, rgba(167, 139, 250, 0.05) 100%);
+  border: 1px solid rgba(45, 212, 191, 0.3); border-radius: 10px;
+  display: flex; align-items: flex-start; gap: 14px;
+}
+.headline-icon {
+  width: 36px; height: 36px; background: var(--teal-bg); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--teal); font-size: 18px; flex-shrink: 0;
+}
+.headline-body { flex: 1; }
+.headline-title { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+.headline-text { font-size: 13px; color: var(--text-2); line-height: 1.6; }
+.headline-text strong { color: var(--teal); font-weight: 600; }
+
+.section-block { padding: 28px 32px 16px; }
+.section-header {
+  display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px;
+}
+.section-title-block h2 {
+  font-size: 22px; font-weight: 700; letter-spacing: -0.01em; color: var(--text);
+}
+.section-title-block p { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.section-meta {
+  font-size: 11px; color: var(--text-3); font-family: 'JetBrains Mono', monospace;
+  text-transform: uppercase; letter-spacing: 0.05em;
+}
+.section-meta.google { color: var(--google); }
+.section-meta.meta { color: var(--teal); }
+
+/* KPI CARDS */
+.kpi-grid {
+  display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; margin-bottom: 16px;
+}
+.kpi-card {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 10px; padding: 16px 18px; transition: all 0.2s;
+}
+.kpi-card:hover { border-color: var(--border-2); background: var(--panel-2); }
+.kpi-card.hero {
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.08) 0%, var(--panel) 100%);
+  border-color: rgba(45, 212, 191, 0.3);
+}
+.kpi-card.hero-google {
+  background: linear-gradient(135deg, rgba(66, 133, 244, 0.08) 0%, var(--panel) 100%);
+  border-color: rgba(66, 133, 244, 0.3);
+}
+.kpi-label {
+  font-size: 10.5px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--text-3); margin-bottom: 8px;
+}
+.kpi-value {
+  font-size: 22px; font-weight: 700; letter-spacing: -0.02em;
+  color: var(--text); line-height: 1.1; margin-bottom: 6px;
+}
+.kpi-value.hero { color: var(--teal); font-size: 24px; }
+.kpi-value.hero-google { color: var(--google); font-size: 24px; }
+.kpi-delta {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11px; font-weight: 600; margin-bottom: 4px;
+  font-family: 'JetBrains Mono', monospace;
+}
+.kpi-delta.up { color: var(--green); }
+.kpi-delta.down { color: var(--red); }
+.kpi-delta.neutral { color: var(--text-3); }
+.kpi-delta-arrow { font-size: 13px; line-height: 1; }
+.kpi-prev { font-size: 10.5px; color: var(--text-3); font-family: 'JetBrains Mono', monospace; }
+
+/* COMPARE PANELS (Meta vs Google) */
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+.compare-panel {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px;
+}
+.compare-panel.meta { border-top: 3px solid var(--teal); }
+.compare-panel.google { border-top: 3px solid var(--google); }
+.compare-head {
+  display: flex; align-items: center; gap: 10px; margin-bottom: 18px;
+  padding-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.compare-logo { font-size: 22px; }
+.compare-logo.meta { color: var(--teal); }
+.compare-logo.google { color: var(--google); }
+.compare-title-block { flex: 1; }
+.compare-title { font-size: 15px; font-weight: 600; }
+.compare-sub { font-size: 11px; color: var(--text-3); font-family: 'JetBrains Mono', monospace; margin-top: 2px; }
+.compare-stat-row {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 10px 0; border-bottom: 1px dashed var(--border);
+}
+.compare-stat-row:last-child { border-bottom: none; }
+.compare-stat-label { font-size: 12.5px; color: var(--text-2); }
+.compare-stat-val { font-size: 16px; font-weight: 700; font-family: 'JetBrains Mono', monospace; }
+.compare-stat-val.meta { color: var(--teal); }
+.compare-stat-val.google { color: var(--google); }
+
+/* INSIGHT ROWS */
+.insight-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 24px; }
+.insight-grid.three { grid-template-columns: repeat(3, 1fr); }
+.insight-grid.one { grid-template-columns: 1fr; }
+
+.insight-row {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 10px; padding: 20px 22px; transition: all 0.2s;
+}
+.insight-row:hover { border-color: var(--border-2); }
+.insight-row.added { border-left: 3px solid var(--green); }
+.insight-row.shifted { border-left: 3px solid var(--amber); }
+.insight-row.removed { border-left: 3px solid var(--red); }
+.insight-row.new { border-left: 3px solid var(--teal); }
+.insight-row.hero {
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.06) 0%, var(--panel) 100%);
+  border-color: var(--teal); border-left: 3px solid var(--teal);
+}
+.insight-row.hero-google {
+  background: linear-gradient(135deg, rgba(66, 133, 244, 0.06) 0%, var(--panel) 100%);
+  border-color: var(--google); border-left: 3px solid var(--google);
+}
+.insight-tag {
+  display: inline-block; font-size: 10px; font-weight: 700;
+  padding: 3px 8px; border-radius: 4px; letter-spacing: 0.05em;
+  font-family: 'JetBrains Mono', monospace; margin-bottom: 10px;
+}
+.insight-tag.added { background: var(--green-bg); color: var(--green); }
+.insight-tag.shifted { background: var(--amber-bg); color: var(--amber); }
+.insight-tag.removed { background: var(--red-bg); color: var(--red); }
+.insight-tag.new { background: var(--teal-bg); color: var(--teal); }
+.insight-tag.google { background: var(--google-bg); color: var(--google); }
+.insight-h { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.35; }
+.insight-detail { font-size: 12.5px; color: var(--text-2); line-height: 1.6; }
+.insight-detail strong { color: var(--teal); font-weight: 600; }
+.insight-detail strong.google { color: var(--google); }
+.insight-yoy {
+  display: flex; align-items: center; gap: 10px;
+  margin-top: 12px; padding-top: 12px;
+  border-top: 1px dashed var(--border); font-size: 11.5px;
+}
+.yoy-side { flex: 1; }
+.yoy-label {
+  font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--text-3); font-family: 'JetBrains Mono', monospace; margin-bottom: 4px;
+}
+.yoy-val { color: var(--text); font-weight: 500; }
+.yoy-val.y25 { color: var(--amber); }
+.yoy-val.y26 { color: var(--teal); }
+.yoy-val.google { color: var(--google); }
+.yoy-arrow { color: var(--text-3); font-size: 14px; padding: 0 4px; }
+
+/* DIAGRAMS */
+.diagram-card {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 10px; padding: 24px; margin-bottom: 24px;
+}
+.diagram-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.diagram-sub { font-size: 11.5px; color: var(--text-3); margin-bottom: 18px; }
+.diagram-canvas { width: 100%; height: auto; display: block; }
+.diagram-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 24px; }
+.legend-row { display: flex; gap: 16px; margin-top: 14px; flex-wrap: wrap; }
+.legend-item {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11px; color: var(--text-2); font-family: 'JetBrains Mono', monospace;
+}
+.legend-swatch { width: 12px; height: 12px; border-radius: 3px; }
+
+/* DELTA TABLE */
+.delta-summary {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 10px; overflow: hidden; margin-bottom: 24px;
+}
+.delta-row {
+  display: grid; grid-template-columns: 110px 1fr 1fr 110px;
+  padding: 14px 20px; border-bottom: 1px solid var(--border);
+  align-items: center; gap: 16px; transition: background 0.15s;
+}
+.delta-row:hover { background: var(--panel-2); }
+.delta-row:last-child { border-bottom: none; }
+.delta-row.header {
+  background: var(--panel-2); font-size: 10.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--text-3); font-family: 'JetBrains Mono', monospace;
+}
+.delta-tag {
+  font-size: 10.5px; font-weight: 700; padding: 4px 10px; border-radius: 4px;
+  font-family: 'JetBrains Mono', monospace; letter-spacing: 0.04em;
+  text-align: center; width: fit-content;
+}
+.delta-tag.added { background: var(--green-bg); color: var(--green); }
+.delta-tag.removed { background: var(--red-bg); color: var(--red); }
+.delta-tag.shifted { background: var(--amber-bg); color: var(--amber); }
+.delta-tag.new { background: var(--teal-bg); color: var(--teal); }
+.delta-tag.google { background: var(--google-bg); color: var(--google); }
+.delta-tag.same { background: var(--panel-3); color: var(--text-3); }
+.delta-feature { font-size: 13px; font-weight: 500; color: var(--text); }
+.delta-feature-sub { font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.delta-cell { font-size: 12.5px; color: var(--text-2); }
+.delta-cell.y25 { color: var(--amber); }
+.delta-cell.y26 { color: var(--teal); }
+.delta-cell.google { color: var(--google); }
+.delta-cell .check { color: var(--green); font-weight: 700; }
+.delta-cell .x { color: var(--red); font-weight: 700; }
+.delta-cell.num { font-family: 'JetBrains Mono', monospace; font-weight: 600; }
+
+/* FUNNEL */
+.funnel-viz { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 24px; }
+.funnel-viz-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.funnel-viz-sub { font-size: 11.5px; color: var(--text-3); margin-bottom: 20px; }
+.funnel-shape { display: flex; flex-direction: column; gap: 6px; align-items: center; }
+.funnel-tier {
+  padding: 14px 18px; border-radius: 6px;
+  display: flex; align-items: center; justify-content: space-between;
+  font-size: 12px; font-weight: 500; border: 1px solid; width: 100%;
+}
+.funnel-tier .tier-label {
+  font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
+.funnel-tier .tier-name { font-size: 13px; font-weight: 600; color: var(--text); }
+.funnel-tier .tier-detail { font-size: 11px; color: var(--text-3); margin-top: 2px; }
+.tier-empty {
+  background: rgba(107, 116, 128, 0.05); border-color: var(--border); color: var(--text-3);
+}
+.tier-empty .tier-name { color: var(--text-3); font-style: italic; }
+.tier-tof { background: var(--blue-bg); border-color: rgba(96,165,250,0.4); color: var(--blue); }
+.tier-mof { background: var(--purple-bg); border-color: rgba(167,139,250,0.4); color: var(--purple); }
+.tier-bof { background: var(--teal-bg); border-color: rgba(45,212,191,0.4); color: var(--teal); }
+.tier-rt { background: var(--amber-bg); border-color: rgba(251,191,36,0.4); color: var(--amber); }
+.tier-exc { background: var(--red-bg); border-color: rgba(248,113,113,0.4); color: var(--red); }
+.tier-w-100 { width: 100%; } .tier-w-85 { width: 85%; } .tier-w-70 { width: 70%; }
+.tier-w-55 { width: 55%; } .tier-w-40 { width: 40%; }
+
+/* MONTH TABS */
+.month-tabs { display: flex; gap: 8px; margin-bottom: 24px; flex-wrap: wrap; }
+.month-tab {
+  padding: 10px 24px; border-radius: 8px;
+  background: var(--panel); border: 1px solid var(--border);
+  color: var(--text-2); font-size: 14px; font-weight: 600;
+  cursor: pointer; font-family: 'Inter', sans-serif; transition: all 0.15s;
+}
+.month-tab:hover { background: var(--panel-2); color: var(--text); border-color: var(--border-2); }
+.month-tab.active { background: var(--teal); color: #0a0d10; border-color: var(--teal); }
+.month-tab.google-active.active { background: var(--google); color: #0a0d10; border-color: var(--google); }
+
+/* COLORED KPI GRID */
+.kpi-grid-colored {
+  display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px;
+}
+.kpi-c {
+  background: var(--panel); border: 1px solid var(--border);
+  border-top: 2px solid var(--teal);
+  border-radius: 10px; padding: 16px 18px; transition: all 0.2s;
+}
+.kpi-c:hover { background: var(--panel-2); }
+.kpi-c.amber { border-top-color: var(--amber); }
+.kpi-c.green { border-top-color: var(--green); }
+.kpi-c.red { border-top-color: var(--red); }
+.kpi-c.purple { border-top-color: var(--purple); }
+.kpi-c.blue { border-top-color: var(--blue); }
+.kpi-c.teal { border-top-color: var(--teal); }
+.kpi-c.google { border-top-color: var(--google); }
+.kpi-c-head {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 11px; font-weight: 600; color: var(--text-3);
+  text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px;
+}
+.kpi-c-icon { font-size: 13px; }
+.kpi-c-icon.amber { color: var(--amber); }
+.kpi-c-icon.green { color: var(--green); }
+.kpi-c-icon.red { color: var(--red); }
+.kpi-c-icon.purple { color: var(--purple); }
+.kpi-c-icon.blue { color: var(--blue); }
+.kpi-c-icon.teal { color: var(--teal); }
+.kpi-c-icon.google { color: var(--google); }
+.kpi-c-val {
+  font-size: 24px; font-weight: 700; color: var(--text);
+  letter-spacing: -0.02em; margin-bottom: 8px; line-height: 1.1;
+}
+.kpi-c-delta {
+  display: flex; align-items: center; gap: 4px;
+  font-size: 11.5px; font-weight: 600; margin-bottom: 4px;
+  font-family: 'JetBrains Mono', monospace;
+}
+.kpi-c-delta.up { color: var(--green); }
+.kpi-c-delta.down { color: var(--red); }
+.kpi-c-delta.neutral { color: var(--text-3); }
+.kpi-c-prev { font-size: 10.5px; color: var(--text-3); font-family: 'JetBrains Mono', monospace; }
+
+@media (max-width: 1300px) { .kpi-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 1200px) { .kpi-grid-colored { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 1100px) {
+  .insight-grid, .insight-grid.three { grid-template-columns: 1fr; }
+  .diagram-grid, .compare-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar { position: relative; height: auto; }
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+  .delta-row { grid-template-columns: 1fr; gap: 8px; }
+}
+@media (max-width: 700px) { .kpi-grid-colored { grid-template-columns: repeat(2, 1fr); } }
+
+.page { display: none; padding-bottom: 48px; }
+.page.active { display: block; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-3); }
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-logo">⌂</div>
+      <div class="brand-text">
+        <div class="brand-name">Teza Doors</div>
+        <div class="brand-sub">Audit 2025 → 2026 · Meta + Google</div>
+      </div>
+    </div>
+
+    <div class="nav-section-label summary">Combined</div>
+    <nav class="nav">
+      <button class="nav-item active summary-active" data-page="combined">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        Combined Overview
+      </button>
+    </nav>
+
+    <div class="nav-section-label meta">Meta Ads</div>
+    <nav class="nav">
+      <button class="nav-item meta-active" data-page="overview">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+        Headline Insights
+      </button>
+      <button class="nav-item meta-active" data-page="performance">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        Performance KPIs
+      </button>
+      <button class="nav-item meta-active" data-page="monthly">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Monthly Results
+      </button>
+      <button class="nav-item meta-active" data-page="creative">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>
+        Creative Evolution
+      </button>
+      <button class="nav-item meta-active" data-page="funnel">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+        Funnel Architecture
+      </button>
+    </nav>
+
+    <div class="nav-section-label google">Google Ads</div>
+    <nav class="nav">
+      <button class="nav-item google-active" data-page="google-overview">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/></svg>
+        Headline Insights
+      </button>
+      <button class="nav-item google-active" data-page="google-performance">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        Performance KPIs
+      </button>
+      <button class="nav-item google-active" data-page="google-monthly">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Monthly Results
+      </button>
+      <button class="nav-item google-active" data-page="google-campaigns">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        Campaigns Breakdown
+      </button>
+    </nav>
+
+    <div class="nav-section-label summary">Synthesis</div>
+    <nav class="nav">
+      <button class="nav-item summary-active" data-page="findings">
+        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        Findings & Roadmap
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <strong>Meta Account</strong>
+      <span class="acct-id">act_1203943157395370</span>
+      <strong style="display: block; margin-top: 10px;">Google Ads · 11 campaigns</strong>
+      <div style="margin-top: 6px;">Currency: USD</div>
+      <div style="margin-top: 4px; color: var(--teal);">Data: Meta CSV + Google XLSX</div>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <div class="topbar">
+      <div class="topbar-left">
+        <div class="year-vs">
+          <span class="year-pill y25">2025</span>
+          <span class="year-vs-arrow">→</span>
+          <span class="year-pill y26">2026 YTD</span>
+        </div>
+        <span style="color: var(--text-2); font-size: 13px;">Meta + Google Creative Intelligence Audit</span>
+      </div>
+      <div class="topbar-right">Teza Doors & Windows · Wise Advertisement</div>
+    </div>
+
+    <div class="note-banner">
+      <span style="font-size: 16px;">ℹ</span>
+      <div>
+        <strong>Data scope:</strong> Meta covers 2025 Jan 22–Dec 31 (FY, 344 days) vs 2026 Jan 1–Apr 30 (119 days YTD). Google Ads covers Jan 1–Apr 30, 2026 only (4 monthly exports). 2025 Google baseline not provided; Google insights are YTD-only and not directly YoY comparable.
+      </div>
+    </div>
+
+    <!-- ═══ COMBINED OVERVIEW ═══ -->
+    <div class="page active" id="page-combined">
+      <div class="headline-banner">
+        <div class="headline-icon">💎</div>
+        <div class="headline-body">
+          <div class="headline-title">The combined Meta + Google story (2026 YTD)</div>
+          <div class="headline-text">
+            Across both channels, Teza spent <strong>$103,008</strong> in the first 4 months of 2026 and generated <strong>$601,916</strong> in tracked purchase value — a blended <strong>5.84× ROAS</strong>. <strong>Google</strong> is the heavier revenue driver ($419K / 7.89× ROAS), <strong>Meta</strong> is the volume engine doing the brand & demand-creation work ($182K / 3.66× ROAS). The two channels are working as a coordinated funnel rather than competing for the same dollar.
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block">
+            <h2>Channel comparison — Jan–Apr 2026</h2>
+            <p>Side-by-side · Meta vs Google performance</p>
+          </div>
+          <div class="section-meta">YTD blended view</div>
+        </div>
+
+        <div class="compare-grid">
+          <div class="compare-panel meta">
+            <div class="compare-head">
+              <div class="compare-logo meta">📘</div>
+              <div class="compare-title-block">
+                <div class="compare-title">Meta Ads</div>
+                <div class="compare-sub">19 campaigns · 40 ad sets · 85 ads</div>
+              </div>
+            </div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Spend</span><span class="compare-stat-val meta">$49,826</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Purchase Value</span><span class="compare-stat-val meta">$182,150</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Purchases</span><span class="compare-stat-val meta">63</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">ROAS</span><span class="compare-stat-val meta">3.66×</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Leads</span><span class="compare-stat-val meta">2,750</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">CPM</span><span class="compare-stat-val meta">$14.38</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">CTR</span><span class="compare-stat-val meta">1.97%</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Impressions</span><span class="compare-stat-val meta">3.47M</span></div>
+          </div>
+
+          <div class="compare-panel google">
+            <div class="compare-head">
+              <div class="compare-logo google">🔍</div>
+              <div class="compare-title-block">
+                <div class="compare-title">Google Ads</div>
+                <div class="compare-sub">11 campaigns · PMAX + Shopping + Search + YouTube + Display</div>
+              </div>
+            </div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Spend</span><span class="compare-stat-val google">$53,182</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Purchase Value</span><span class="compare-stat-val google">$419,766</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Purchases</span><span class="compare-stat-val google">175</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">ROAS</span><span class="compare-stat-val google">7.89×</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Conversions (all)</span><span class="compare-stat-val google">1,560</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">CPM</span><span class="compare-stat-val google">$11.92</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">CTR</span><span class="compare-stat-val google">1.44%</span></div>
+            <div class="compare-stat-row"><span class="compare-stat-label">Impressions</span><span class="compare-stat-val google">4.46M</span></div>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-title">Channel share · Spend vs Purchase Value</div>
+          <div class="diagram-sub">Meta and Google split spend almost evenly (48 / 52), but Google delivers 70% of tracked purchase value</div>
+          <svg class="diagram-canvas" id="diagram-channel-split" viewBox="0 0 800 320" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-title">Combined Monthly Trajectory · Purchase Value</div>
+          <div class="diagram-sub">Both channels broke out in April — total monthly purchase value reached $310K in April alone</div>
+          <svg class="diagram-canvas" id="diagram-combined-pv" viewBox="0 0 800 340" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+
+        <div class="insight-grid">
+          <div class="insight-row hero">
+            <span class="insight-tag new">META</span>
+            <div class="insight-h">Meta is the demand creation engine</div>
+            <div class="insight-detail">
+              Lower ROAS but higher leads volume (2,750 leads YTD), bigger top-of-funnel reach. Meta's job is filling the audience pool that Google's high-intent traffic converts. Looking at Meta in isolation undersells it.
+            </div>
+          </div>
+          <div class="insight-row hero-google">
+            <span class="insight-tag google">GOOGLE</span>
+            <div class="insight-h">Google captures and closes demand</div>
+            <div class="insight-detail">
+              7.89× ROAS · 175 purchases · $419K value. PMAX_Top_24 alone returns 15× ROAS. Google catches intent at the search/shopping moment — much of which Meta's awareness work created upstream.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ META: HEADLINE ═══ -->
+    <div class="page" id="page-overview">
+      <div class="headline-banner">
+        <div class="headline-icon">⚡</div>
+        <div class="headline-body">
+          <div class="headline-title">The Meta story</div>
+          <div class="headline-text">
+            2025 spent <strong>$108.9K</strong> and tracked <strong>$1,530</strong> purchase value (ROAS 0.01×). In <strong>4 months of 2026</strong>, $49.8K spent has generated <strong>$182,150</strong> at <strong>3.66× ROAS</strong> — a <strong>119× lift</strong>. Catalog Ads + OUTCOME_SALES + proper tracking unlocked it.
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Top 6 Meta Strategic Shifts</h2><p>What changed between 2025 and 2026 — CSV-backed</p></div>
+          <div class="section-meta meta">Meta · Strategic Operations</div>
+        </div>
+
+        <div class="insight-grid">
+          <div class="insight-row hero">
+            <span class="insight-tag new">IMPACT</span>
+            <div class="insight-h">Catalog + Sales objective → $182K purchase value</div>
+            <div class="insight-detail">
+              2025 had $0 catalog spend and 2 tracked purchases all year. 2026: 3 catalog campaigns, $6,244 spend, 63 purchases, <strong>$182,150 value</strong>, 3.66× ROAS.
+            </div>
+            <div class="insight-yoy">
+              <div class="yoy-side"><div class="yoy-label">2025 PV</div><div class="yoy-val y25">$1,530 (FY)</div></div>
+              <div class="yoy-arrow">→</div>
+              <div class="yoy-side"><div class="yoy-label">2026 PV</div><div class="yoy-val y26">$182,150 (YTD)</div></div>
+            </div>
+          </div>
+
+          <div class="insight-row new">
+            <span class="insight-tag new">NEW</span>
+            <div class="insight-h">Catalog Ads (Dynamic Product Feed)</div>
+            <div class="insight-detail">2025 no catalog connected. 2026: 3 active catalog campaigns, $6,244 spend, retargeting browsed SKUs.</div>
+            <div class="insight-yoy">
+              <div class="yoy-side"><div class="yoy-label">2025</div><div class="yoy-val y25">$0 / 0 camps</div></div>
+              <div class="yoy-arrow">→</div>
+              <div class="yoy-side"><div class="yoy-label">2026</div><div class="yoy-val y26">$6,244 / 3 camps</div></div>
+            </div>
+          </div>
+
+          <div class="insight-row new">
+            <span class="insight-tag new">NEW</span>
+            <div class="insight-h">Sales / Purchase campaigns scaled</div>
+            <div class="insight-detail">2025: $2,964 spend, 1 purchase. 2026: $6,614 spend, <strong>47 purchases</strong>, $156,126 value — drives 86% of Meta PV.</div>
+            <div class="insight-yoy">
+              <div class="yoy-side"><div class="yoy-label">2025</div><div class="yoy-val y25">1 / $1,530</div></div>
+              <div class="yoy-arrow">→</div>
+              <div class="yoy-side"><div class="yoy-label">2026</div><div class="yoy-val y26">47 / $156,126</div></div>
+            </div>
+          </div>
+
+          <div class="insight-row added">
+            <span class="insight-tag added">ADDED</span>
+            <div class="insight-h">Retargeting became a dedicated layer</div>
+            <div class="insight-detail">2025 had no BOF/RT campaigns. 2026: BOF + RT with "Lead 180d + website visitors 30d" audiences + converter exclusions.</div>
+          </div>
+
+          <div class="insight-row shifted">
+            <span class="insight-tag shifted">SHIFTED</span>
+            <div class="insight-h">Efficiency improved across the board</div>
+            <div class="insight-detail">CPL $21.99→$18.12 (−18%). CTR 1.14%→1.97% (+73%). CPM $19.70→$14.38 (−27%). Creative is working harder per dollar.</div>
+          </div>
+
+          <div class="insight-row removed">
+            <span class="insight-tag removed">REMOVED</span>
+            <div class="insight-h">Awareness / Reach deprecated</div>
+            <div class="insight-detail">2025: $2,299 awareness spend. 2026: $129 (replaced by OUTCOME_ENGAGEMENT for warm-audience building).</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ META: PERFORMANCE ═══ -->
+    <div class="page" id="page-performance">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Meta Performance KPIs · 2025 vs 2026 YTD</h2><p>Aggregated from Meta Ads Manager CSV export</p></div>
+          <div class="section-meta meta">CSV-backed</div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card hero">
+            <div class="kpi-label">Purchase Value</div>
+            <div class="kpi-value hero">$182.2K</div>
+            <div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> +11,810% vs 2025</div>
+            <div class="kpi-prev">2025: $1,530</div>
+          </div>
+          <div class="kpi-card hero"><div class="kpi-label">Purchases</div><div class="kpi-value hero">63</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> +3,050%</div><div class="kpi-prev">2025: 2</div></div>
+          <div class="kpi-card hero"><div class="kpi-label">ROAS</div><div class="kpi-value hero">3.66×</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> from 0.01×</div><div class="kpi-prev">2025: 0.01×</div></div>
+          <div class="kpi-card hero"><div class="kpi-label">Cost per Purchase</div><div class="kpi-value hero">$790.89</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↓</span> −98.5%</div><div class="kpi-prev">2025: $54,493</div></div>
+          <div class="kpi-card hero"><div class="kpi-label">Avg Order Value</div><div class="kpi-value hero">$2,891</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> +278%</div><div class="kpi-prev">2025: $765</div></div>
+          <div class="kpi-card hero"><div class="kpi-label">Sales-Obj PV</div><div class="kpi-value hero">$156.1K</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> +10,103%</div><div class="kpi-prev">2025: $1,530</div></div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card"><div class="kpi-label">CPL</div><div class="kpi-value">$18.12</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↓</span> −17.6%</div><div class="kpi-prev">2025: $21.99</div></div>
+          <div class="kpi-card"><div class="kpi-label">CTR (All)</div><div class="kpi-value">1.97%</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> +73%</div><div class="kpi-prev">2025: 1.14%</div></div>
+          <div class="kpi-card"><div class="kpi-label">CPM</div><div class="kpi-value">$14.38</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↓</span> −27%</div><div class="kpi-prev">2025: $19.70</div></div>
+          <div class="kpi-card"><div class="kpi-label">Leads</div><div class="kpi-value">2,750</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> 55% in 33% time</div><div class="kpi-prev">2025: 4,957</div></div>
+          <div class="kpi-card"><div class="kpi-label">Link Clicks</div><div class="kpi-value">68.2K</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> +8% in 33% time</div><div class="kpi-prev">2025: 63.1K</div></div>
+          <div class="kpi-card"><div class="kpi-label">Spend</div><div class="kpi-value">$49.8K</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> 46% in 33% time</div><div class="kpi-prev">2025: $109.0K</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ META: MONTHLY ═══ -->
+    <div class="page" id="page-monthly">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Meta Ads — Monthly Performance</h2><p>Per-month breakdown for Jan–Apr 2026 · Comparison vs prior month · All values in USD</p></div>
+          <div class="section-meta meta">CSV-backed</div>
+        </div>
+        <div class="note-banner" style="margin: 0 0 20px;">
+          <span style="font-size: 16px;">⚠</span>
+          <div><strong>Story:</strong> Jan–Mar steady (~$12K/mo, 6–16 purchases). <strong>April broke out</strong> — 34 purchases worth $119,839, 3.6× MoM jump.</div>
+        </div>
+        <div class="month-tabs">
+          <button class="month-tab" data-month="Jan" data-channel="meta">Jan</button>
+          <button class="month-tab" data-month="Feb" data-channel="meta">Feb</button>
+          <button class="month-tab" data-month="Mar" data-channel="meta">Mar</button>
+          <button class="month-tab active" data-month="Apr" data-channel="meta">Apr</button>
+        </div>
+        <div class="kpi-grid-colored" id="meta-monthly-kpis"></div>
+        <div class="diagram-card" style="margin-top: 24px;">
+          <div class="diagram-title">Meta Monthly Trend · Purchase Value & Purchases</div>
+          <div class="diagram-sub">Gradual climb Jan–Mar, then a 3.6× MoM jump in April</div>
+          <svg class="diagram-canvas" id="diagram-meta-trend" viewBox="0 0 800 320" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ META: CREATIVE ═══ -->
+    <div class="page" id="page-creative">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Creative Evolution</h2><p>Production system, formats, hook discipline (Meta)</p></div>
+          <div class="section-meta meta">Meta</div>
+        </div>
+        <div class="insight-grid">
+          <div class="insight-row added">
+            <span class="insight-tag added">EVOLVED</span>
+            <div class="insight-h">Production velocity nearly tripled</div>
+            <div class="insight-detail">2025: 1 ad / 3.8 days. 2026: 1 ad / 1.4 days. Asset-system approach + AI avatar pipeline accelerating refresh.</div>
+          </div>
+          <div class="insight-row added">
+            <span class="insight-tag added">EVOLVED</span>
+            <div class="insight-h">CTR up 73% while CPM dropped 27%</div>
+            <div class="insight-detail">Creative working harder per dollar — better hooks drive more clicks per impression; Meta rewards engagement with lower CPM.</div>
+          </div>
+          <div class="insight-row added">
+            <span class="insight-tag added">ADDED</span>
+            <div class="insight-h">3-Hook Rule as launch precondition</div>
+            <div class="insight-detail">2025: ~5% triple-hook compliant. 2026: ~80% — Visual + Text-on-Screen + Verbal in first 3 seconds.</div>
+          </div>
+          <div class="insight-row added">
+            <span class="insight-tag added">ADDED</span>
+            <div class="insight-h">AI avatar production track online</div>
+            <div class="insight-detail">Zero in 2025. 2026: ClickUp → Claude → HeyGen → n8n pipeline; AI avatar variants alongside owner-on-camera.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ META: FUNNEL ═══ -->
+    <div class="page" id="page-funnel">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Funnel Architecture (Meta)</h2><p>From broadcast (2025) to layered & sequenced (2026)</p></div>
+          <div class="section-meta meta">Meta</div>
+        </div>
+        <div class="diagram-grid">
+          <div class="funnel-viz">
+            <div class="funnel-viz-title">2025 · single-layer</div>
+            <div class="funnel-viz-sub">90% of spend in TOF Lead Gen; no dedicated BOF/RT</div>
+            <div class="funnel-shape">
+              <div class="funnel-tier tier-tof tier-w-100"><div><div class="tier-label">TOF</div><div class="tier-name">TOF | Lead Gen | Products</div><div class="tier-detail">$98K of $109K total</div></div></div>
+              <div class="funnel-tier tier-empty tier-w-85"><div><div class="tier-label">MOF</div><div class="tier-name">No dedicated stage</div></div></div>
+              <div class="funnel-tier tier-bof tier-w-70"><div><div class="tier-label">BOF</div><div class="tier-name">Engagement_October — mixed</div></div></div>
+              <div class="funnel-tier tier-empty tier-w-55"><div><div class="tier-label">RT</div><div class="tier-name">No dedicated retargeting</div></div></div>
+              <div class="funnel-tier tier-empty tier-w-40"><div><div class="tier-label">EXC</div><div class="tier-name">No exclusions</div></div></div>
+            </div>
+          </div>
+          <div class="funnel-viz">
+            <div class="funnel-viz-title">2026 · layered & sequenced</div>
+            <div class="funnel-viz-sub">TOF + BOF + RT + EXC</div>
+            <div class="funnel-shape">
+              <div class="funnel-tier tier-tof tier-w-100"><div><div class="tier-label">TOF</div><div class="tier-name">TOF | Lead Gen | LAL Lead WM 34+</div></div></div>
+              <div class="funnel-tier tier-mof tier-w-85"><div><div class="tier-label">MOF</div><div class="tier-name">Engagement warm audiences</div></div></div>
+              <div class="funnel-tier tier-bof tier-w-70"><div><div class="tier-label">BOF</div><div class="tier-name">SALE | BOF | CBO — Sales obj</div><div class="tier-detail">$156K PV · 47 purchases</div></div></div>
+              <div class="funnel-tier tier-rt tier-w-55"><div><div class="tier-label">RT</div><div class="tier-name">Catalog | Site visitors 30d</div><div class="tier-detail">3 catalog camps · $6.2K</div></div></div>
+              <div class="funnel-tier tier-exc tier-w-40"><div><div class="tier-label">EXC</div><div class="tier-name">Lead 180d + visitor 30d</div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ GOOGLE: HEADLINE ═══ -->
+    <div class="page" id="page-google-overview">
+      <div class="headline-banner" style="background: linear-gradient(135deg, rgba(66, 133, 244, 0.08) 0%, rgba(167, 139, 250, 0.05) 100%); border-color: rgba(66, 133, 244, 0.3);">
+        <div class="headline-icon" style="background: var(--google-bg); color: var(--google);">🔍</div>
+        <div class="headline-body">
+          <div class="headline-title">The Google story</div>
+          <div class="headline-text">
+            Google Ads spent <strong style="color: var(--google);">$53,182</strong> across 4 months and generated <strong style="color: var(--google);">$419,766</strong> in purchase value at <strong style="color: var(--google);">7.89× ROAS</strong>. PMAX is the engine — <strong style="color: var(--google);">PMAX_Top_24_Locations alone delivers 15.23× ROAS</strong>. Shopping campaigns are the runner-up at 9.85× ROAS.
+          </div>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Top Google Ads Insights · Jan–Apr 2026</h2><p>The structure, the winners, the opportunities</p></div>
+          <div class="section-meta google">Google · YTD</div>
+        </div>
+
+        <div class="insight-grid">
+          <div class="insight-row hero-google">
+            <span class="insight-tag google">PMAX_TOP_24 = HERO</span>
+            <div class="insight-h">PMAX_Top_24_Locations delivers 15.23× ROAS</div>
+            <div class="insight-detail">
+              $11,367 spent → <strong class="google">$173,147 purchase value · 62.7 purchases · 1.4M impressions</strong>. Targeting the highest-converting 24 metros consistently outperforms broader geos. This is the most efficient campaign in either channel.
+            </div>
+          </div>
+
+          <div class="insight-row hero-google">
+            <span class="insight-tag google">SHOPPING = SECOND</span>
+            <div class="insight-h">New Shopping Campaign — 9.85× ROAS, $130K value</div>
+            <div class="insight-detail">
+              $13,274 spent → <strong class="google">$130,732 value · 60.7 purchases</strong>. Product feed is doing direct-revenue heavy lifting; complements PMAX's geo focus with SKU-level intent capture.
+            </div>
+          </div>
+
+          <div class="insight-row new">
+            <span class="insight-tag new">FUNNEL BALANCE</span>
+            <div class="insight-h">Local store visits = volume play, not pure ROAS</div>
+            <div class="insight-detail">
+              $19,626 spend (highest in Google) → $89,161 value · 4.54× ROAS. Lower ROAS than PMAX_Top_24 but drives foot traffic, calls (27 in March), form submissions. Different KPI — store visits & calls, not just online purchase.
+            </div>
+          </div>
+
+          <div class="insight-row added">
+            <span class="insight-tag added">SUPPORT LAYER</span>
+            <div class="insight-h">Branded KWs at 39.46% CTR — the cheapest demand</div>
+            <div class="insight-detail">
+              $1,214 spent · 1,024 clicks · $6,888 value · 5.67× ROAS. People who search "Teza Doors" by name are the warmest possible audience. Tiny spend, high return — defending the brand SERP.
+            </div>
+          </div>
+
+          <div class="insight-row shifted">
+            <span class="insight-tag shifted">UNDERUTILIZED</span>
+            <div class="insight-h">Garage Doors & Windows Search getting no purchase tracking</div>
+            <div class="insight-detail">
+              Garage Doors: $1,866 spend, 1 purchase, $0 value tracked. Windows: $608 spend, 0 purchases. These verticals are getting traffic (834 + 242 clicks) but no purchase signal — either tracking gap or LP not converting.
+            </div>
+          </div>
+
+          <div class="insight-row removed">
+            <span class="insight-tag removed">DEAD WEIGHT</span>
+            <div class="insight-h">Display-AbandonCard sitting at $0 / 0 impressions</div>
+            <div class="insight-detail">
+              The Display-AbandonCard-DynamicRemarketing campaign appears in all 4 monthly reports but with zero spend, impressions, or activity. Either misconfigured (no remarketing list populated, ad disapproved) or simply never launched. Worth auditing.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ GOOGLE: PERFORMANCE ═══ -->
+    <div class="page" id="page-google-performance">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Google Ads Performance KPIs · Jan–Apr 2026 YTD</h2><p>Aggregated across 4 monthly Google Ads exports</p></div>
+          <div class="section-meta google">XLSX-backed</div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card hero-google">
+            <div class="kpi-label">Purchase Value</div>
+            <div class="kpi-value hero-google">$419.8K</div>
+            <div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> YTD total</div>
+            <div class="kpi-prev">Apr: $190.1K</div>
+          </div>
+          <div class="kpi-card hero-google"><div class="kpi-label">ROAS</div><div class="kpi-value hero-google">7.89×</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> Apr peak 9.53×</div><div class="kpi-prev">PMAX_Top_24: 15.23×</div></div>
+          <div class="kpi-card hero-google"><div class="kpi-label">Purchases</div><div class="kpi-value hero-google">175</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↑</span> Apr: 80 alone</div><div class="kpi-prev">Jan: 12</div></div>
+          <div class="kpi-card hero-google"><div class="kpi-label">Conversions (all)</div><div class="kpi-value hero-google">1,560</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> Includes calls + forms</div><div class="kpi-prev">Apr: 759</div></div>
+          <div class="kpi-card hero-google"><div class="kpi-label">Spend</div><div class="kpi-value hero-google">$53.2K</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> Avg $13.3K/mo</div><div class="kpi-prev">Apr peak: $20.0K</div></div>
+          <div class="kpi-card hero-google"><div class="kpi-label">Cost per Purchase</div><div class="kpi-value hero-google">$304.59</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↓</span> vs Meta's $791</div><div class="kpi-prev">2.6× more efficient than Meta</div></div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card"><div class="kpi-label">Impressions</div><div class="kpi-value">4.46M</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> Higher than Meta (3.47M)</div><div class="kpi-prev">Apr: 1.82M</div></div>
+          <div class="kpi-card"><div class="kpi-label">Clicks</div><div class="kpi-value">64.4K</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> Avg CPC $0.83</div><div class="kpi-prev">Apr: 23.1K</div></div>
+          <div class="kpi-card"><div class="kpi-label">CTR</div><div class="kpi-value">1.44%</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> Branded: 39.46%</div><div class="kpi-prev">Lower than Meta 1.97%</div></div>
+          <div class="kpi-card"><div class="kpi-label">CPM</div><div class="kpi-value">$11.92</div><div class="kpi-delta up"><span class="kpi-delta-arrow">↓</span> Cheaper than Meta</div><div class="kpi-prev">Meta CPM: $14.38</div></div>
+          <div class="kpi-card"><div class="kpi-label">Active Campaigns</div><div class="kpi-value">11</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> PMAX+Shop+Search+YT+Display</div><div class="kpi-prev">Across 5 campaign types</div></div>
+          <div class="kpi-card"><div class="kpi-label">Avg Order Value</div><div class="kpi-value">$2,404</div><div class="kpi-delta neutral"><span class="kpi-delta-arrow">●</span> Similar to Meta's $2,891</div><div class="kpi-prev">Consistent across channels</div></div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-title">Google Spend by Campaign Type</div>
+          <div class="diagram-sub">PMAX + Shopping + Local PMAX = 84% of Google spend, drive 95% of purchase value</div>
+          <svg class="diagram-canvas" id="diagram-google-type-spend" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-title">ROAS by Campaign · the efficiency view</div>
+          <div class="diagram-sub">PMAX_Top_24 at 15.23× is the standout — Shopping at 9.85× is the runner-up</div>
+          <svg class="diagram-canvas" id="diagram-google-roas" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ GOOGLE: MONTHLY ═══ -->
+    <div class="page" id="page-google-monthly">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Google Ads — Monthly Performance</h2><p>Per-month breakdown for Jan–Apr 2026 · Comparison vs prior month</p></div>
+          <div class="section-meta google">XLSX-backed</div>
+        </div>
+        <div class="note-banner" style="margin: 0 0 20px;">
+          <span style="font-size: 16px;">⚠</span>
+          <div><strong>Story:</strong> Google ramped fast. January: $7.8K spend → $24K value (3.15×). April: $20.0K spend → <strong>$190K value (9.53× ROAS)</strong>. Spend doubled, value 8×'d — perfect scaling.</div>
+        </div>
+        <div class="month-tabs">
+          <button class="month-tab" data-month="Jan" data-channel="google">Jan</button>
+          <button class="month-tab" data-month="Feb" data-channel="google">Feb</button>
+          <button class="month-tab" data-month="Mar" data-channel="google">Mar</button>
+          <button class="month-tab active google-active" data-month="Apr" data-channel="google">Apr</button>
+        </div>
+        <div class="kpi-grid-colored" id="google-monthly-kpis"></div>
+        <div class="diagram-card" style="margin-top: 24px;">
+          <div class="diagram-title">Google Monthly Trend · Purchase Value & Spend</div>
+          <div class="diagram-sub">Both lines climbed every month, with April delivering the biggest leap</div>
+          <svg class="diagram-canvas" id="diagram-google-trend" viewBox="0 0 800 320" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ GOOGLE: CAMPAIGNS ═══ -->
+    <div class="page" id="page-google-campaigns">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Google Campaigns Breakdown · YTD totals</h2><p>All 11 campaigns ranked by purchase value</p></div>
+          <div class="section-meta google">YTD aggregate</div>
+        </div>
+
+        <div class="delta-summary">
+          <div class="delta-row header" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div>#</div><div>Campaign</div><div style="text-align:right;">Spend</div><div style="text-align:right;">Purchases</div><div style="text-align:right;">Purch. Value</div><div style="text-align:right;">CTR</div><div style="text-align:right;">ROAS</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell google" style="font-weight:700;">1</div>
+            <div><div class="delta-feature">PMAX_Top_24_Locations</div><div class="delta-feature-sub">Performance Max · top 24 metros</div></div>
+            <div class="delta-cell num" style="text-align:right;">$11,367</div>
+            <div class="delta-cell num" style="text-align:right;">62.7</div>
+            <div class="delta-cell num google" style="text-align:right;font-weight:700;">$173,147</div>
+            <div class="delta-cell num" style="text-align:right;">0.96%</div>
+            <div class="delta-cell num google" style="text-align:right;font-weight:700;">15.23×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell google" style="font-weight:700;">2</div>
+            <div><div class="delta-feature">New Shopping Campaign — OCT 2025</div><div class="delta-feature-sub">Standard Shopping · product feed</div></div>
+            <div class="delta-cell num" style="text-align:right;">$13,274</div>
+            <div class="delta-cell num" style="text-align:right;">60.7</div>
+            <div class="delta-cell num google" style="text-align:right;font-weight:700;">$130,732</div>
+            <div class="delta-cell num" style="text-align:right;">1.40%</div>
+            <div class="delta-cell num google" style="text-align:right;font-weight:700;">9.85×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell google" style="font-weight:700;">3</div>
+            <div><div class="delta-feature">Local store visits and promotions-PMAX</div><div class="delta-feature-sub">PMAX optimized for store visits</div></div>
+            <div class="delta-cell num" style="text-align:right;">$19,626</div>
+            <div class="delta-cell num" style="text-align:right;">34.2</div>
+            <div class="delta-cell num google" style="text-align:right;font-weight:700;">$89,161</div>
+            <div class="delta-cell num" style="text-align:right;">1.44%</div>
+            <div class="delta-cell num google" style="text-align:right;">4.54×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell google" style="font-weight:700;">4</div>
+            <div><div class="delta-feature">PMAX (USA, Exclude Top 25)</div><div class="delta-feature-sub">PMAX · non-top metros</div></div>
+            <div class="delta-cell num" style="text-align:right;">$2,849</div>
+            <div class="delta-cell num" style="text-align:right;">8.5</div>
+            <div class="delta-cell num google" style="text-align:right;">$15,975</div>
+            <div class="delta-cell num" style="text-align:right;">1.75%</div>
+            <div class="delta-cell num" style="text-align:right;">5.61×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell google" style="font-weight:700;">5</div>
+            <div><div class="delta-feature">Branded KWs</div><div class="delta-feature-sub">Brand-defense search</div></div>
+            <div class="delta-cell num" style="text-align:right;">$1,214</div>
+            <div class="delta-cell num" style="text-align:right;">4.0</div>
+            <div class="delta-cell num google" style="text-align:right;">$6,888</div>
+            <div class="delta-cell num green" style="text-align:right;font-weight:700;">39.46%</div>
+            <div class="delta-cell num" style="text-align:right;">5.67×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell google" style="font-weight:700;">6</div>
+            <div><div class="delta-feature">Replacement & Installation Search</div><div class="delta-feature-sub">Service-line search</div></div>
+            <div class="delta-cell num" style="text-align:right;">$607</div>
+            <div class="delta-cell num" style="text-align:right;">1.0</div>
+            <div class="delta-cell num google" style="text-align:right;">$2,800</div>
+            <div class="delta-cell num" style="text-align:right;">3.31%</div>
+            <div class="delta-cell num" style="text-align:right;">4.61×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell google" style="font-weight:700;">7</div>
+            <div><div class="delta-feature">TEZA YOUTUBE ADD WINDOW #1+#2</div><div class="delta-feature-sub">YouTube video campaigns</div></div>
+            <div class="delta-cell num" style="text-align:right;">$609</div>
+            <div class="delta-cell num" style="text-align:right;">0.5</div>
+            <div class="delta-cell num google" style="text-align:right;">$1,061</div>
+            <div class="delta-cell num" style="text-align:right;">~2%</div>
+            <div class="delta-cell num" style="text-align:right;">1.74×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell" style="color: var(--text-3); font-weight:700;">8</div>
+            <div><div class="delta-feature">Garage Doors — New Search Campaign</div><div class="delta-feature-sub">No purchase value tracked</div></div>
+            <div class="delta-cell num" style="text-align:right;">$1,866</div>
+            <div class="delta-cell num" style="text-align:right;">1.0</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--red);">$0</div>
+            <div class="delta-cell num green" style="text-align:right;">6.71%</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--red);">0.00×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell" style="color: var(--text-3); font-weight:700;">9</div>
+            <div><div class="delta-feature">Display-ViewItem-DynamicRemarketing</div><div class="delta-feature-sub">No purchase value tracked</div></div>
+            <div class="delta-cell num" style="text-align:right;">$1,161</div>
+            <div class="delta-cell num" style="text-align:right;">2.0</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--red);">$0</div>
+            <div class="delta-cell num" style="text-align:right;">4.31%</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--red);">0.00×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell" style="color: var(--text-3); font-weight:700;">10</div>
+            <div><div class="delta-feature">Windows — New Search Campaign</div><div class="delta-feature-sub">No purchase value tracked</div></div>
+            <div class="delta-cell num" style="text-align:right;">$608</div>
+            <div class="delta-cell num" style="text-align:right;">0.0</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--red);">$0</div>
+            <div class="delta-cell num" style="text-align:right;">3.53%</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--red);">0.00×</div>
+          </div>
+          <div class="delta-row" style="grid-template-columns: 40px 1fr 100px 100px 100px 90px 100px;">
+            <div class="delta-cell" style="color: var(--text-3); font-weight:700;">11</div>
+            <div><div class="delta-feature">Display-AbandonCard-DynamicRemarket</div><div class="delta-feature-sub" style="color: var(--red);">No activity / not delivering</div></div>
+            <div class="delta-cell num" style="text-align:right; color: var(--text-3);">$0</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--text-3);">0</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--text-3);">$0</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--text-3);">—</div>
+            <div class="delta-cell num" style="text-align:right; color: var(--text-3);">—</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ FINDINGS ═══ -->
+    <div class="page" id="page-findings">
+      <div class="section-block">
+        <div class="section-header">
+          <div class="section-title-block"><h2>Combined Findings & Roadmap</h2><p>What's working · what's broken · what to do next</p></div>
+          <div class="section-meta">Both channels</div>
+        </div>
+
+        <h3 style="font-size: 13px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 12px; font-family: 'JetBrains Mono', monospace;">Wins · what 2026 got right</h3>
+        <div class="insight-grid three">
+          <div class="insight-row added"><span class="insight-tag added">WIN</span><div class="insight-h">Combined $601K purchase value YTD</div><div class="insight-detail">Across Meta ($182K) + Google ($420K), at 5.84× blended ROAS on $103K spend. The two-channel system is compounding.</div></div>
+          <div class="insight-row added"><span class="insight-tag added">WIN</span><div class="insight-h">PMAX_Top_24 = 15× ROAS engine</div><div class="insight-detail">$11K spend → $173K value. The geo-concentration strategy is the single highest-leverage campaign in the entire portfolio.</div></div>
+          <div class="insight-row added"><span class="insight-tag added">WIN</span><div class="insight-h">Meta efficiency improved across CPL/CTR/CPM</div><div class="insight-detail">All three metrics improved YoY: −18% / +73% / −27%. Creative is doing more work per dollar.</div></div>
+        </div>
+
+        <h3 style="font-size: 13px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.08em; margin: 32px 0 12px; font-family: 'JetBrains Mono', monospace;">Gaps · what's still broken</h3>
+        <div class="insight-grid three">
+          <div class="insight-row removed"><span class="insight-tag removed">GAP</span><div class="insight-h">3 Google campaigns tracking $0 PV</div><div class="insight-detail">Garage Doors ($1,866), Windows ($608), Display-ViewItem ($1,161) — together $3.6K spend with no purchase value attributed. Conversion tracking or LP issue.</div></div>
+          <div class="insight-row removed"><span class="insight-tag removed">GAP</span><div class="insight-h">Display-AbandonCard fully inactive</div><div class="insight-detail">Zero spend, zero impressions across all 4 months. The campaign exists but doesn't run — needs to be debugged or removed.</div></div>
+          <div class="insight-row removed"><span class="insight-tag removed">GAP</span><div class="insight-h">Meta CAPI deduplication not verified</div><div class="insight-detail">The 119× YoY purchase lift may be partly inflated by pixel + CAPI double-counting. Worth verifying event_id dedup in Events Manager.</div></div>
+        </div>
+
+        <h3 style="font-size: 13px; font-weight: 600; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.08em; margin: 32px 0 12px; font-family: 'JetBrains Mono', monospace;">Roadmap · what to do next</h3>
+        <div class="delta-summary">
+          <div class="delta-row header"><div>Priority</div><div>Initiative</div><div>Why it matters</div><div style="text-align:right;">Channel</div></div>
+          <div class="delta-row"><div><span class="delta-tag removed">P0</span></div><div><div class="delta-feature">Scale PMAX_Top_24 spend share</div></div><div class="delta-cell">15× ROAS is rare. Push from $11K to $20-25K spend over next quarter; expand to top 36 metros.</div><div class="delta-cell mono google" style="text-align:right;">Google</div></div>
+          <div class="delta-row"><div><span class="delta-tag removed">P0</span></div><div><div class="delta-feature">Fix Search campaign conversion tracking</div></div><div class="delta-cell">Garage Doors + Windows getting clicks but no PV attributed. Audit LP conversion events, ensure Google Ads tag firing on form submit.</div><div class="delta-cell mono google" style="text-align:right;">Google</div></div>
+          <div class="delta-row"><div><span class="delta-tag removed">P0</span></div><div><div class="delta-feature">Verify Meta CAPI deduplication</div></div><div class="delta-cell">Confirm 63 purchases isn't inflated. Events Manager → Test Events. Lock signal quality before scaling Sales obj.</div><div class="delta-cell mono meta" style="text-align:right;">Meta</div></div>
+          <div class="delta-row"><div><span class="delta-tag shifted">P1</span></div><div><div class="delta-feature">Investigate or remove AbandonCard campaign</div></div><div class="delta-cell">Zero activity across 4 months. Either fix the remarketing list / approve creative or delete to stop cluttering reports.</div><div class="delta-cell mono google" style="text-align:right;">Google</div></div>
+          <div class="delta-row"><div><span class="delta-tag shifted">P1</span></div><div><div class="delta-feature">Scale Meta catalog spend share to 25-30%</div></div><div class="delta-cell">Currently $6.2K of $49.8K (12%). Catalog is highest-ROAS proven on Meta. Expand to 8+ campaigns; add seasonal sets.</div><div class="delta-cell mono meta" style="text-align:right;">Meta</div></div>
+          <div class="delta-row"><div><span class="delta-tag shifted">P1</span></div><div><div class="delta-feature">Drive Meta purchase events to 50+/wk</div></div><div class="delta-cell">Currently 3.7/wk — below Meta optimization threshold. Sales obj can't fully optimize without volume.</div><div class="delta-cell mono meta" style="text-align:right;">Meta</div></div>
+          <div class="delta-row"><div><span class="delta-tag added">P2</span></div><div><div class="delta-feature">Build full-funnel attribution view</div></div><div class="delta-cell">Meta drives Google demand. Set up GA4 cross-channel attribution to credit Meta for downstream Google conversions.</div><div class="delta-cell mono" style="text-align:right;">Cross-channel</div></div>
+          <div class="delta-row"><div><span class="delta-tag added">P2</span></div><div><div class="delta-feature">Activate YouTube Ads scale-up</div></div><div class="delta-cell">YouTube WINDOW #2 only $457 spend YTD. Use Meta's high-performing video creative on YT for cheap brand impressions.</div><div class="delta-cell mono google" style="text-align:right;">Google</div></div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script>
+const navItems = document.querySelectorAll('.nav-item');
+const pages = document.querySelectorAll('.page');
+
+navItems.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const target = btn.dataset.page;
+    navItems.forEach(n => n.classList.remove('active'));
+    pages.forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    const targetPage = document.getElementById('page-' + target);
+    if (targetPage) {
+      targetPage.classList.add('active');
+      renderChartsForPage(target);
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+});
+
+// ======== DATA ========
+const metaMonthly = {
+  Jan: { spend: 11839, imp: 788066, reach: 158518, leads: 613, clicks: 12064, purch: 6, pv: 12695, cpl: 19.31, ctr: 1.53, cpm: 15.02, cpc: 0.98, freq: 4.97 },
+  Feb: { spend: 12295, imp: 867566, reach: 171606, leads: 842, clicks: 14264, purch: 7, pv: 16217, cpl: 14.60, ctr: 1.64, cpm: 14.17, cpc: 0.86, freq: 5.06 },
+  Mar: { spend: 11995, imp: 915020, reach: 165802, leads: 726, clicks: 15437, purch: 16, pv: 33399, cpl: 16.52, ctr: 1.69, cpm: 13.11, cpc: 0.78, freq: 5.52 },
+  Apr: { spend: 13697, imp: 894965, reach: 159776, leads: 569, clicks: 26434, purch: 34, pv: 119839, cpl: 24.07, ctr: 2.95, cpm: 15.30, cpc: 0.52, freq: 5.60 }
+};
+const googleMonthly = {
+  Jan: { spend: 7836.55, imp: 478078, clicks: 8147, ctr: 1.70, cpc: 0.96, cpm: 16.39, conv: 192.41, purch: 11.66, pv: 24689.46, roas: 3.15 },
+  Feb: { spend: 14391.39, imp: 1350298, clicks: 16594, ctr: 1.23, cpc: 0.87, cpm: 10.66, conv: 343.24, purch: 46.02, pv: 124856.02, roas: 8.68 },
+  Mar: { spend: 10999.07, imp: 808061, clicks: 16527, ctr: 2.05, cpc: 0.67, cpm: 13.61, conv: 265.95, purch: 37.42, pv: 80074.30, roas: 7.28 },
+  Apr: { spend: 19954.78, imp: 1824899, clicks: 23104, ctr: 1.27, cpc: 0.86, cpm: 10.93, conv: 758.54, purch: 79.51, pv: 190145.90, roas: 9.53 }
+};
+const monthOrder = ['Jan', 'Feb', 'Mar', 'Apr'];
+
+function fmtNum(n, prefix = '', suffix = '') {
+  if (n >= 1000000) return prefix + (n/1000000).toFixed(2) + 'M' + suffix;
+  if (n >= 10000) return prefix + (n/1000).toFixed(1) + 'K' + suffix;
+  if (n >= 1000) return prefix + n.toLocaleString('en-US', {maximumFractionDigits: 0}) + suffix;
+  return prefix + n.toLocaleString('en-US', {maximumFractionDigits: 2}) + suffix;
+}
+
+function pctChange(curr, prev) {
+  if (!prev) return null;
+  return ((curr - prev) / prev) * 100;
+}
+
+let currentMetaMonth = 'Apr';
+let currentGoogleMonth = 'Apr';
+
+function renderMetaMonth(month) {
+  const container = document.getElementById('meta-monthly-kpis');
+  if (!container) return;
+  const idx = monthOrder.indexOf(month);
+  const prev = idx > 0 ? monthOrder[idx - 1] : null;
+  const d = metaMonthly[month];
+  const p = prev ? metaMonthly[prev] : null;
+  const costMetrics = ['cpl', 'cpm', 'cpc'];
+
+  const cards = [
+    { key: 'pv', label: 'Purchase Value', icon: '$', cls: 'teal', val: fmtNum(d.pv, '$') },
+    { key: 'purch', label: 'Purchases', icon: '◉', cls: 'green', val: d.purch.toString() },
+    { key: 'leads', label: 'Leads', icon: '◉', cls: 'green', val: d.leads.toLocaleString() },
+    { key: 'spend', label: 'Amount Spent', icon: '$', cls: 'amber', val: fmtNum(d.spend, '$') },
+    { key: 'imp', label: 'Impressions', icon: '◐', cls: 'blue', val: fmtNum(d.imp) },
+    { key: 'reach', label: 'Reach', icon: '◯', cls: 'blue', val: fmtNum(d.reach) },
+    { key: 'clicks', label: 'Link Clicks', icon: '↗', cls: 'blue', val: fmtNum(d.clicks) },
+    { key: 'ctr', label: 'CTR (all)', icon: '↗', cls: 'green', val: d.ctr.toFixed(2) + '%' },
+    { key: 'cpm', label: 'CPM', icon: '$', cls: 'amber', val: '$' + d.cpm.toFixed(2) },
+    { key: 'cpl', label: 'Cost per Lead', icon: '$', cls: 'amber', val: '$' + d.cpl.toFixed(2) },
+    { key: 'cpc', label: 'CPC (all)', icon: '$', cls: 'amber', val: '$' + d.cpc.toFixed(2) },
+    { key: 'freq', label: 'Frequency', icon: '⊙', cls: 'purple', val: d.freq.toFixed(2) + '×' }
+  ];
+
+  container.innerHTML = cards.map(c => {
+    let deltaHtml = '';
+    if (p && p[c.key] !== undefined) {
+      const pct = pctChange(d[c.key], p[c.key]);
+      const isCost = costMetrics.includes(c.key);
+      const goingUp = pct >= 0;
+      let cls, arrow, displayPct;
+      if (Math.abs(pct) < 0.5) { cls = 'neutral'; arrow = '●'; displayPct = pct.toFixed(1); }
+      else if (isCost) { cls = goingUp ? 'down' : 'up'; arrow = goingUp ? '↗' : '↘'; displayPct = (goingUp ? '+' : '') + pct.toFixed(1); }
+      else { cls = goingUp ? 'up' : 'down'; arrow = goingUp ? '↗' : '↘'; displayPct = (goingUp ? '+' : '') + pct.toFixed(1); }
+      deltaHtml = `<div class="kpi-c-delta ${cls}">${arrow} ${displayPct}% vs ${prev}</div>`;
+      let prevVal;
+      if (c.key === 'pv' || c.key === 'spend') prevVal = fmtNum(p[c.key], '$');
+      else if (c.key === 'ctr') prevVal = p[c.key].toFixed(2) + '%';
+      else if (c.key === 'cpm' || c.key === 'cpl' || c.key === 'cpc') prevVal = '$' + p[c.key].toFixed(2);
+      else if (c.key === 'freq') prevVal = p[c.key].toFixed(2) + '×';
+      else if (typeof p[c.key] === 'number' && p[c.key] >= 1000) prevVal = fmtNum(p[c.key]);
+      else prevVal = p[c.key].toLocaleString();
+      deltaHtml += `<div class="kpi-c-prev">Prev: ${prevVal}</div>`;
+    } else {
+      deltaHtml = `<div class="kpi-c-delta neutral">● First month</div><div class="kpi-c-prev">No prior</div>`;
+    }
+    return `<div class="kpi-c ${c.cls}"><div class="kpi-c-head"><span class="kpi-c-icon ${c.cls}">${c.icon}</span>${c.label}</div><div class="kpi-c-val">${c.val}</div>${deltaHtml}</div>`;
+  }).join('');
+}
+
+function renderGoogleMonth(month) {
+  const container = document.getElementById('google-monthly-kpis');
+  if (!container) return;
+  const idx = monthOrder.indexOf(month);
+  const prev = idx > 0 ? monthOrder[idx - 1] : null;
+  const d = googleMonthly[month];
+  const p = prev ? googleMonthly[prev] : null;
+  const costMetrics = ['cpc', 'cpm'];
+
+  const cards = [
+    { key: 'pv', label: 'Purchase Value', icon: '$', cls: 'google', val: fmtNum(d.pv, '$') },
+    { key: 'roas', label: 'ROAS', icon: '⊙', cls: 'green', val: d.roas.toFixed(2) + '×' },
+    { key: 'purch', label: 'Purchases', icon: '◉', cls: 'green', val: d.purch.toFixed(1) },
+    { key: 'conv', label: 'Conversions', icon: '◉', cls: 'green', val: d.conv.toFixed(0) },
+    { key: 'spend', label: 'Cost', icon: '$', cls: 'amber', val: fmtNum(d.spend, '$') },
+    { key: 'imp', label: 'Impressions', icon: '◐', cls: 'blue', val: fmtNum(d.imp) },
+    { key: 'clicks', label: 'Clicks', icon: '↗', cls: 'blue', val: fmtNum(d.clicks) },
+    { key: 'ctr', label: 'CTR', icon: '↗', cls: 'green', val: d.ctr.toFixed(2) + '%' },
+    { key: 'cpc', label: 'Avg. CPC', icon: '$', cls: 'amber', val: '$' + d.cpc.toFixed(2) },
+    { key: 'cpm', label: 'CPM', icon: '$', cls: 'amber', val: '$' + d.cpm.toFixed(2) }
+  ];
+
+  container.innerHTML = cards.map(c => {
+    let deltaHtml = '';
+    if (p && p[c.key] !== undefined) {
+      const pct = pctChange(d[c.key], p[c.key]);
+      const isCost = costMetrics.includes(c.key);
+      const goingUp = pct >= 0;
+      let cls, arrow, displayPct;
+      if (Math.abs(pct) < 0.5) { cls = 'neutral'; arrow = '●'; displayPct = pct.toFixed(1); }
+      else if (isCost) { cls = goingUp ? 'down' : 'up'; arrow = goingUp ? '↗' : '↘'; displayPct = (goingUp ? '+' : '') + pct.toFixed(1); }
+      else { cls = goingUp ? 'up' : 'down'; arrow = goingUp ? '↗' : '↘'; displayPct = (goingUp ? '+' : '') + pct.toFixed(1); }
+      deltaHtml = `<div class="kpi-c-delta ${cls}">${arrow} ${displayPct}% vs ${prev}</div>`;
+      let prevVal;
+      if (c.key === 'pv' || c.key === 'spend') prevVal = fmtNum(p[c.key], '$');
+      else if (c.key === 'ctr') prevVal = p[c.key].toFixed(2) + '%';
+      else if (c.key === 'cpm' || c.key === 'cpc') prevVal = '$' + p[c.key].toFixed(2);
+      else if (c.key === 'roas') prevVal = p[c.key].toFixed(2) + '×';
+      else if (typeof p[c.key] === 'number' && p[c.key] >= 1000) prevVal = fmtNum(p[c.key]);
+      else prevVal = p[c.key].toLocaleString();
+      deltaHtml += `<div class="kpi-c-prev">Prev: ${prevVal}</div>`;
+    } else {
+      deltaHtml = `<div class="kpi-c-delta neutral">● First month</div><div class="kpi-c-prev">No prior</div>`;
+    }
+    return `<div class="kpi-c ${c.cls}"><div class="kpi-c-head"><span class="kpi-c-icon ${c.cls}">${c.icon}</span>${c.label}</div><div class="kpi-c-val">${c.val}</div>${deltaHtml}</div>`;
+  }).join('');
+}
+
+// ============ CHARTS ============
+function drawChannelSplit() {
+  const svg = document.getElementById('diagram-channel-split');
+  if (!svg) return;
+  svg.innerHTML = '';
+  const W = 800, H = 320;
+  const padL = 130, padR = 80, padT = 30, padB = 60;
+  const data = [
+    { label: 'Spend', meta: 49826, google: 53182, total: 103008, prefix: '$', suffix: '' },
+    { label: 'Purchase Value', meta: 182150, google: 419766, total: 601916, prefix: '$', suffix: '' },
+  ];
+  const rowH = (H - padT - padB) / data.length;
+  const chartW = W - padL - padR;
+
+  data.forEach((d, i) => {
+    const y = padT + i * rowH;
+    const cy = y + rowH / 2;
+    const metaPct = d.meta / d.total;
+    const googlePct = d.google / d.total;
+    const metaW = metaPct * chartW;
+    const googleW = googlePct * chartW;
+
+    svg.innerHTML += `<text x="${padL - 12}" y="${cy + 4}" text-anchor="end" fill="#e8ecef" font-size="12" font-weight="600" font-family="JetBrains Mono">${d.label}</text>`;
+    // Total bar bg
+    svg.innerHTML += `<rect x="${padL}" y="${cy - 22}" width="${chartW}" height="44" fill="#1d2530" rx="6"/>`;
+    // Meta segment
+    svg.innerHTML += `<rect x="${padL}" y="${cy - 22}" width="${metaW}" height="44" fill="#2dd4bf" opacity="0.85" rx="6 0 0 6"/>`;
+    // Google segment
+    svg.innerHTML += `<rect x="${padL + metaW}" y="${cy - 22}" width="${googleW}" height="44" fill="#4285f4" opacity="0.85" rx="0 6 6 0"/>`;
+    // Labels in bars
+    svg.innerHTML += `<text x="${padL + metaW/2}" y="${cy + 2}" text-anchor="middle" fill="#0a0d10" font-size="13" font-weight="700" font-family="JetBrains Mono">${d.prefix}${(d.meta/1000).toFixed(0)}K (${(metaPct*100).toFixed(0)}%)</text>`;
+    svg.innerHTML += `<text x="${padL + metaW + googleW/2}" y="${cy + 2}" text-anchor="middle" fill="#0a0d10" font-size="13" font-weight="700" font-family="JetBrains Mono">${d.prefix}${(d.google/1000).toFixed(0)}K (${(googlePct*100).toFixed(0)}%)</text>`;
+    // Total label right
+    svg.innerHTML += `<text x="${padL + chartW + 10}" y="${cy + 4}" fill="#a4adb8" font-size="11" font-family="JetBrains Mono">${d.prefix}${(d.total/1000).toFixed(0)}K</text>`;
+  });
+
+  // Legend
+  svg.innerHTML += `<rect x="${padL}" y="${H - 30}" width="14" height="14" fill="#2dd4bf" rx="3"/>`;
+  svg.innerHTML += `<text x="${padL + 22}" y="${H - 19}" fill="#e8ecef" font-size="12" font-family="JetBrains Mono">Meta Ads</text>`;
+  svg.innerHTML += `<rect x="${padL + 120}" y="${H - 30}" width="14" height="14" fill="#4285f4" rx="3"/>`;
+  svg.innerHTML += `<text x="${padL + 142}" y="${H - 19}" fill="#e8ecef" font-size="12" font-family="JetBrains Mono">Google Ads</text>`;
+}
+
+function drawCombinedPVTrend() {
+  const svg = document.getElementById('diagram-combined-pv');
+  if (!svg) return;
+  svg.innerHTML = '';
+  const W = 800, H = 340;
+  const padL = 80, padR = 50, padT = 40, padB = 60;
+  const chartW = W - padL - padR;
+  const chartH = H - padT - padB;
+  const maxVal = 200000;
+  const groupW = chartW / monthOrder.length;
+  const barW = 32;
+
+  // Grid
+  for (let i = 0; i <= 4; i++) {
+    const y = padT + (chartH * i) / 4;
+    const val = maxVal - (maxVal * i) / 4;
+    svg.innerHTML += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#232b37" stroke-width="1" stroke-dasharray="2 4"/>`;
+    svg.innerHTML += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#6b7480" font-size="10" font-family="JetBrains Mono">$${(val/1000).toFixed(0)}K</text>`;
+  }
+
+  monthOrder.forEach((m, i) => {
+    const groupCenter = padL + groupW * (i + 0.5);
+    const metaPV = metaMonthly[m].pv;
+    const googlePV = googleMonthly[m].pv;
+    const combined = metaPV + googlePV;
+
+    const hMeta = (metaPV / maxVal) * chartH;
+    const yMeta = padT + chartH - hMeta;
+    svg.innerHTML += `<rect x="${groupCenter - barW - 3}" y="${yMeta}" width="${barW}" height="${hMeta}" fill="#2dd4bf" opacity="0.85" rx="3"/>`;
+    svg.innerHTML += `<text x="${groupCenter - barW/2 - 3}" y="${yMeta - 6}" text-anchor="middle" fill="#2dd4bf" font-size="10" font-weight="700" font-family="JetBrains Mono">$${(metaPV/1000).toFixed(0)}K</text>`;
+
+    const hGoogle = (googlePV / maxVal) * chartH;
+    const yGoogle = padT + chartH - hGoogle;
+    svg.innerHTML += `<rect x="${groupCenter + 3}" y="${yGoogle}" width="${barW}" height="${hGoogle}" fill="#4285f4" opacity="0.95" rx="3"/>`;
+    svg.innerHTML += `<text x="${groupCenter + barW/2 + 3}" y="${yGoogle - 6}" text-anchor="middle" fill="#4285f4" font-size="10" font-weight="700" font-family="JetBrains Mono">$${(googlePV/1000).toFixed(0)}K</text>`;
+
+    svg.innerHTML += `<text x="${groupCenter}" y="${H - padB + 22}" text-anchor="middle" fill="#a4adb8" font-size="12" font-weight="600">${m}</text>`;
+    svg.innerHTML += `<text x="${groupCenter}" y="${H - padB + 38}" text-anchor="middle" fill="#a78bfa" font-size="11" font-weight="700" font-family="JetBrains Mono">Total: $${(combined/1000).toFixed(0)}K</text>`;
+  });
+
+  // Legend
+  svg.innerHTML += `<rect x="${padL}" y="14" width="10" height="10" fill="#2dd4bf" rx="2"/>`;
+  svg.innerHTML += `<text x="${padL + 16}" y="23" fill="#a4adb8" font-size="11" font-family="JetBrains Mono">Meta Purchase Value</text>`;
+  svg.innerHTML += `<rect x="${padL + 200}" y="14" width="10" height="10" fill="#4285f4" rx="2"/>`;
+  svg.innerHTML += `<text x="${padL + 216}" y="23" fill="#a4adb8" font-size="11" font-family="JetBrains Mono">Google Purchase Value</text>`;
+}
+
+function drawMetaTrend() {
+  const svg = document.getElementById('diagram-meta-trend');
+  if (!svg) return;
+  svg.innerHTML = '';
+  const W = 800, H = 320;
+  const padL = 70, padR = 70, padT = 40, padB = 60;
+  const chartW = W - padL - padR;
+  const chartH = H - padT - padB;
+  const maxPV = 120000, maxPurch = 35;
+
+  for (let i = 0; i <= 4; i++) {
+    const y = padT + (chartH * i) / 4;
+    const val = maxPV - (maxPV * i) / 4;
+    svg.innerHTML += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#232b37" stroke-width="1" stroke-dasharray="2 4"/>`;
+    svg.innerHTML += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#fbbf24" font-size="10" font-family="JetBrains Mono">$${(val/1000).toFixed(0)}K</text>`;
+    const pv = maxPurch - (maxPurch * i) / 4;
+    svg.innerHTML += `<text x="${W - padR + 8}" y="${y + 4}" text-anchor="start" fill="#2dd4bf" font-size="10" font-family="JetBrains Mono">${pv.toFixed(0)}</text>`;
+  }
+
+  monthOrder.forEach((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    svg.innerHTML += `<text x="${x}" y="${H - padB + 22}" text-anchor="middle" fill="#a4adb8" font-size="12" font-weight="600">${m}</text>`;
+  });
+
+  const pvPath = monthOrder.map((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    const y = padT + chartH - (metaMonthly[m].pv / maxPV) * chartH;
+    return (i === 0 ? 'M' : 'L') + ` ${x} ${y}`;
+  }).join(' ');
+  const purchPath = monthOrder.map((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    const y = padT + chartH - (metaMonthly[m].purch / maxPurch) * chartH;
+    return (i === 0 ? 'M' : 'L') + ` ${x} ${y}`;
+  }).join(' ');
+
+  svg.innerHTML += `<path d="${pvPath}" fill="none" stroke="#fbbf24" stroke-width="2.5"/>`;
+  svg.innerHTML += `<path d="${purchPath}" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>`;
+
+  monthOrder.forEach((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    const yPV = padT + chartH - (metaMonthly[m].pv / maxPV) * chartH;
+    const yP = padT + chartH - (metaMonthly[m].purch / maxPurch) * chartH;
+    svg.innerHTML += `<circle cx="${x}" cy="${yPV}" r="5" fill="#fbbf24" stroke="#0a0d10" stroke-width="2"/>`;
+    svg.innerHTML += `<circle cx="${x}" cy="${yP}" r="5" fill="#2dd4bf" stroke="#0a0d10" stroke-width="2"/>`;
+    svg.innerHTML += `<text x="${x}" y="${yPV - 12}" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="700" font-family="JetBrains Mono">$${(metaMonthly[m].pv/1000).toFixed(0)}K</text>`;
+    svg.innerHTML += `<text x="${x}" y="${yP + 18}" text-anchor="middle" fill="#2dd4bf" font-size="10" font-weight="700" font-family="JetBrains Mono">${metaMonthly[m].purch}</text>`;
+  });
+
+  svg.innerHTML += `<rect x="${padL}" y="10" width="10" height="10" fill="#fbbf24" rx="2"/>`;
+  svg.innerHTML += `<text x="${padL + 16}" y="19" fill="#a4adb8" font-size="11" font-family="JetBrains Mono">PV (left axis)</text>`;
+  svg.innerHTML += `<rect x="${padL + 140}" y="10" width="10" height="10" fill="#2dd4bf" rx="2"/>`;
+  svg.innerHTML += `<text x="${padL + 156}" y="19" fill="#a4adb8" font-size="11" font-family="JetBrains Mono">Purchases (right axis)</text>`;
+}
+
+function drawGoogleTrend() {
+  const svg = document.getElementById('diagram-google-trend');
+  if (!svg) return;
+  svg.innerHTML = '';
+  const W = 800, H = 320;
+  const padL = 70, padR = 70, padT = 40, padB = 60;
+  const chartW = W - padL - padR;
+  const chartH = H - padT - padB;
+  const maxPV = 200000, maxSpend = 25000;
+
+  for (let i = 0; i <= 4; i++) {
+    const y = padT + (chartH * i) / 4;
+    const val = maxPV - (maxPV * i) / 4;
+    svg.innerHTML += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#232b37" stroke-width="1" stroke-dasharray="2 4"/>`;
+    svg.innerHTML += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#4285f4" font-size="10" font-family="JetBrains Mono">$${(val/1000).toFixed(0)}K</text>`;
+    const sp = maxSpend - (maxSpend * i) / 4;
+    svg.innerHTML += `<text x="${W - padR + 8}" y="${y + 4}" text-anchor="start" fill="#fbbf24" font-size="10" font-family="JetBrains Mono">$${(sp/1000).toFixed(0)}K</text>`;
+  }
+
+  monthOrder.forEach((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    svg.innerHTML += `<text x="${x}" y="${H - padB + 22}" text-anchor="middle" fill="#a4adb8" font-size="12" font-weight="600">${m}</text>`;
+  });
+
+  const pvPath = monthOrder.map((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    const y = padT + chartH - (googleMonthly[m].pv / maxPV) * chartH;
+    return (i === 0 ? 'M' : 'L') + ` ${x} ${y}`;
+  }).join(' ');
+  const spPath = monthOrder.map((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    const y = padT + chartH - (googleMonthly[m].spend / maxSpend) * chartH;
+    return (i === 0 ? 'M' : 'L') + ` ${x} ${y}`;
+  }).join(' ');
+
+  svg.innerHTML += `<path d="${pvPath}" fill="none" stroke="#4285f4" stroke-width="2.5"/>`;
+  svg.innerHTML += `<path d="${spPath}" fill="none" stroke="#fbbf24" stroke-width="2.5" stroke-dasharray="4 4"/>`;
+
+  monthOrder.forEach((m, i) => {
+    const x = padL + (chartW * (i + 0.5)) / monthOrder.length;
+    const yPV = padT + chartH - (googleMonthly[m].pv / maxPV) * chartH;
+    const ySp = padT + chartH - (googleMonthly[m].spend / maxSpend) * chartH;
+    svg.innerHTML += `<circle cx="${x}" cy="${yPV}" r="5" fill="#4285f4" stroke="#0a0d10" stroke-width="2"/>`;
+    svg.innerHTML += `<circle cx="${x}" cy="${ySp}" r="5" fill="#fbbf24" stroke="#0a0d10" stroke-width="2"/>`;
+    svg.innerHTML += `<text x="${x}" y="${yPV - 12}" text-anchor="middle" fill="#4285f4" font-size="10" font-weight="700" font-family="JetBrains Mono">$${(googleMonthly[m].pv/1000).toFixed(0)}K</text>`;
+    svg.innerHTML += `<text x="${x}" y="${ySp + 18}" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="700" font-family="JetBrains Mono">$${(googleMonthly[m].spend/1000).toFixed(1)}K</text>`;
+  });
+
+  svg.innerHTML += `<rect x="${padL}" y="10" width="10" height="10" fill="#4285f4" rx="2"/>`;
+  svg.innerHTML += `<text x="${padL + 16}" y="19" fill="#a4adb8" font-size="11" font-family="JetBrains Mono">PV (left axis)</text>`;
+  svg.innerHTML += `<rect x="${padL + 140}" y="10" width="10" height="10" fill="#fbbf24" rx="2"/>`;
+  svg.innerHTML += `<text x="${padL + 156}" y="19" fill="#a4adb8" font-size="11" font-family="JetBrains Mono">Spend (right axis)</text>`;
+}
+
+function drawGoogleTypeSpend() {
+  const svg = document.getElementById('diagram-google-type-spend');
+  if (!svg) return;
+  svg.innerHTML = '';
+  const W = 800, H = 360;
+  const padL = 200, padR = 60, padT = 30, padB = 30;
+  const types = [
+    { name: 'PMAX (Performance Max)', spend: 33842, pv: 278269, color: '#4285f4' },
+    { name: 'Shopping', spend: 13274, pv: 130732, color: '#34a853' },
+    { name: 'Search (Branded + Generic)', spend: 4295, pv: 9688, color: '#fbbf24' },
+    { name: 'YouTube Video', spend: 609, pv: 1061, color: '#f87171' },
+    { name: 'Display Remarketing', spend: 1161, pv: 0, color: '#a78bfa' },
+  ];
+  const rowH = (H - padT - padB) / types.length;
+  const chartW = W - padL - padR;
+  const maxSpend = 35000;
+
+  types.forEach((t, i) => {
+    const y = padT + i * rowH;
+    const cy = y + rowH / 2;
+    svg.innerHTML += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" fill="#e8ecef" font-size="11" font-weight="600" font-family="JetBrains Mono">${t.name}</text>`;
+    const w = (t.spend / maxSpend) * chartW;
+    svg.innerHTML += `<rect x="${padL}" y="${cy - 12}" width="${w}" height="24" fill="${t.color}" opacity="0.85" rx="4"/>`;
+    svg.innerHTML += `<text x="${padL + w + 8}" y="${cy + 4}" fill="${t.color}" font-size="11" font-weight="700" font-family="JetBrains Mono">$${(t.spend/1000).toFixed(1)}K · PV $${(t.pv/1000).toFixed(0)}K</text>`;
+  });
+}
+
+function drawGoogleRoas() {
+  const svg = document.getElementById('diagram-google-roas');
+  if (!svg) return;
+  svg.innerHTML = '';
+  const W = 800, H = 400;
+  const padL = 230, padR = 60, padT = 20, padB = 30;
+  const campaigns = [
+    { name: 'PMAX_Top_24_Locations', roas: 15.23, pv: 173147 },
+    { name: 'New Shopping Campaign', roas: 9.85, pv: 130732 },
+    { name: 'Branded KWs', roas: 5.67, pv: 6888 },
+    { name: 'PMAX (USA Exclude Top 25)', roas: 5.61, pv: 15975 },
+    { name: 'Replacement & Installation', roas: 4.61, pv: 2800 },
+    { name: 'Local store visits PMAX', roas: 4.54, pv: 89161 },
+    { name: 'TEZA YOUTUBE ADD WINDOW', roas: 1.74, pv: 1061 },
+    { name: 'Garage Doors Search', roas: 0, pv: 0 },
+    { name: 'Windows Search', roas: 0, pv: 0 },
+    { name: 'Display-ViewItem RT', roas: 0, pv: 0 },
+  ];
+  const rowH = (H - padT - padB) / campaigns.length;
+  const chartW = W - padL - padR;
+  const maxRoas = 16;
+
+  for (let i = 0; i <= 4; i++) {
+    const x = padL + (chartW * i) / 4;
+    const val = (maxRoas * i) / 4;
+    svg.innerHTML += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#232b37" stroke-width="1" stroke-dasharray="2 4"/>`;
+    svg.innerHTML += `<text x="${x}" y="${H - padB + 16}" text-anchor="middle" fill="#6b7480" font-size="10" font-family="JetBrains Mono">${val.toFixed(0)}×</text>`;
+  }
+
+  campaigns.forEach((c, i) => {
+    const y = padT + i * rowH;
+    const cy = y + rowH / 2;
+    svg.innerHTML += `<text x="${padL - 10}" y="${cy + 4}" text-anchor="end" fill="#e8ecef" font-size="11" font-weight="500" font-family="JetBrains Mono">${c.name}</text>`;
+    if (c.roas > 0) {
+      const w = (c.roas / maxRoas) * chartW;
+      const color = c.roas >= 10 ? '#4ade80' : c.roas >= 5 ? '#4285f4' : c.roas >= 3 ? '#fbbf24' : '#f87171';
+      svg.innerHTML += `<rect x="${padL}" y="${cy - 8}" width="${w}" height="16" fill="${color}" opacity="0.85" rx="3"/>`;
+      svg.innerHTML += `<text x="${padL + w + 6}" y="${cy + 4}" fill="${color}" font-size="11" font-weight="700" font-family="JetBrains Mono">${c.roas.toFixed(2)}×</text>`;
+    } else {
+      svg.innerHTML += `<rect x="${padL}" y="${cy - 8}" width="6" height="16" fill="#3d1515" rx="3"/>`;
+      svg.innerHTML += `<text x="${padL + 12}" y="${cy + 4}" fill="#f87171" font-size="11" font-weight="700" font-family="JetBrains Mono">0× (no PV tracked)</text>`;
+    }
+  });
+}
+
+function renderChartsForPage(page) {
+  if (page === 'combined') { drawChannelSplit(); drawCombinedPVTrend(); }
+  if (page === 'monthly') drawMetaTrend();
+  if (page === 'google-monthly') drawGoogleTrend();
+  if (page === 'google-performance') { drawGoogleTypeSpend(); drawGoogleRoas(); }
+}
+
+// Month tab clicks
+document.querySelectorAll('.month-tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const channel = btn.dataset.channel;
+    const month = btn.dataset.month;
+    // Deactivate siblings of same channel
+    document.querySelectorAll(`.month-tab[data-channel="${channel}"]`).forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (channel === 'meta') { currentMetaMonth = month; renderMetaMonth(month); }
+    else { currentGoogleMonth = month; renderGoogleMonth(month); }
+  });
+});
+
+// Initial renders
+drawChannelSplit();
+drawCombinedPVTrend();
+drawMetaTrend();
+drawGoogleTrend();
+drawGoogleTypeSpend();
+drawGoogleRoas();
+renderMetaMonth(currentMetaMonth);
+renderGoogleMonth(currentGoogleMonth);
+</script>
+
+</body>
+</html>
